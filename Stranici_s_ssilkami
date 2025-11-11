@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ 
+    <h3>Страница 1</h3>
+<ul>
+    <li>
+    <a href="new.html">Страница 2</a>
+    </li>
+    <li>
+    <a href="new1.html">Страница 3</a>
+    </li>
+
+</ul>
+
+<h3>Таблица Еды</h3>
+<table>
+    <tr>Классификация овощей по цветам</tr>
+    <tr>
+        <td>Номер</td>
+        <td>Название</td>
+        <td>Цвет</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Помидор</td>
+        <td>Красный</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Апельсин</td>
+        <td>Жёлтый</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Яблоко</td>
+        <td>Зеленый</td>
+    </tr>
+</table>
+
+</body>
+</html>
